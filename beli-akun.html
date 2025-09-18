@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+</head>
+
+<body>
+  
+</body>
+
+</html><!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beli Akun Game - IYAZZZ STORE</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+<style>
+body { background-color: #ffffff; color: #1a1a4d; font-family: 'Roboto', sans-serif; margin: 0; padding: 0; }
+header { background-color: #1a1a4d; color: #fff; text-align: center; padding: 30px 20px; }
+header h1 { font-family: 'Anton', sans-serif; font-size: 3rem; letter-spacing: 2px; }
+header p { color: #c0c0ff; font-size: 1.1rem; }
+
+main { padding: 30px 20px; max-width: 1200px; margin: auto; }
+h2.section-title { text-align: center; margin: 40px 0 20px; font-family: 'Anton', sans-serif; }
+
+.account-list { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+.account-card { background-color: #f5f7ff; border: 2px solid #1a1a4d; border-radius: 15px; width: 300px; padding: 20px; box-shadow: 0 5px 15px rgba(26,26,77,0.2); text-align: center; position: relative; }
+.account-card h3 { margin-top: 0; color: #1a1a4d; }
+.account-card ul { text-align: left; padding-left: 20px; }
+.account-card ul li { margin-bottom: 5px; font-size: 0.95rem; }
+.price { font-weight: bold; font-size: 1.1rem; margin: 10px 0; }
+
+.buy-btn { display: inline-block; background-color: #1a1a4d; color: #fff; padding: 10px 15px; border-radius: 10px; font-weight: bold; cursor: pointer; margin-top: 10px; transition: background 0.3s; }
+.buy-btn:hover { background-color: #333399; }
+
+/* Modal */
+.modal { display: none; position: fixed; z-index: 100; left: 0; top: 0; width: 100%; height: 100%; overflow: auto; background-color: rgba(0,0,0,0.7); }
+.modal-content { background-color: #f5f7ff; margin: 15% auto; padding: 20px; border-radius: 15px; width: 90%; max-width: 400px; text-align: center; }
+.modal h3 { margin-top: 0; }
+.modal button { margin: 10px 5px; padding: 10px 15px; border: none; border-radius: 10px; font-weight: bold; cursor: pointer; background-color: #1a1a4d; color: #fff; transition: background 0.3s; }
+.modal button:hover { background-color: #333399; }
+select { width: 100%; padding: 5px; border-radius: 5px; margin-bottom: 10px; }
+</style>
+</head>
+<body>
+
+<header>
+<h1>🎮 IYAZZZ STORE</h1>
+<p>Pilih akun game favoritmu dan lakukan pembayaran dengan mudah.</p>
+</header>
+
+<main>
+
+<!-- MOBILE LEGENDS -->
+<h2 class="section-title">Akun Mobile Legends</h2>
+<div class="account-list">
+  <div class="account-card">
+    <h3>Akun ML 1</h3>
+    <ul>
+      <li>Rank: Mythic</li>
+      <li>Hero: 60+</li>
+      <li>Skin: Alucard Blood Moon, Gusion Cyber Ops, Kagura Kimono</li>
+      <li>Diamond: 2000+</li>
+    </ul>
+    <div class="price">Harga: Rp500.000</div>
+    <div class="buy-btn" onclick="openPaymentModal('ML 1', 500000)">Beli Akun</div>
+  </div>
+  <div class="account-card">
+    <h3>Akun ML 2</h3>
+    <ul>
+      <li>Rank: Mythic</li>
+      <li>Hero: 55+</li>
+      <li>Skin: Lesley Sniper, Hayabusa Blood Moon, Lancelot Fafnir</li>
+      <li>Diamond: 1500+</li>
+    </ul>
+    <div class="price">Harga: Rp400.000</div>
+    <div class="buy-btn" onclick="openPaymentModal('ML 2', 400000)">Beli Akun</div>
+  </div>
+  <div class="account-card">
+    <h3>Akun ML 3</h3>
+    <ul>
+      <li>Rank: Legend</li>
+      <li>Hero: 40+</li>
+      <li>Skin: Miya Arcana, Saber Crimson, Fanny Angelic</li>
+      <li>Diamond: 1000+</li>
+    </ul>
+    <div class="price">Harga: Rp300.000</div>
+    <div class="buy-btn" onclick="openPaymentModal('ML 3', 300000)">Beli Akun</div>
+  </div>
+  <div class="account-card">
+    <h3>Akun ML 4</h3>
+    <ul>
+      <li>Rank: Epic</li>
+      <li>Hero: 30+</li>
+      <li>Skin: Natalia Shadow, Chou Superhero, Tigreal Lionheart</li>
+      <li>Diamond: 500+</li>
+    </ul>
+    <div class="price">Harga: Rp200.000</div>
+    <div class="buy-btn" onclick="openPaymentModal('ML 4', 200000)">Beli Akun</div>
+  </div>
+</div>
+
+<!-- FREE FIRE -->
+<h2 class="section-title">Akun Free Fire</h2>
+<div class="account-list">
+  <div class="account-card">
+    <h3>Akun FF 1</h3>
+    <ul>
+      <li>Level: 70</li>
+      <li>Karakter: Alok, Chrono, Kelly</li>
+      <li>Skin Senjata: AK-47 Dragunov, M1014 Midnight</li>
+      <li>Diamond: 1000+</li>
+    </ul>
+    <div class="price">Harga: Rp400.000</div>
+    <div class="buy-btn" onclick="openPaymentModal('FF 1', 400000)">Beli Akun</div>
+  </div>
+  <div class="account-card">
+    <h3>Akun FF 2</h3>
+    <ul>
+      <li>Level: 65</li>
+      <li>Karakter: Jota, Moco, Antonio</li>
+      <li>Skin Senjata: MP40 Blue Flame, M1887 Dragon</li>
+      <li>Diamond: 800+</li>
+    </ul>
+    <div class="price">Harga: Rp350.000</div>
+    <div class="buy-btn" onclick="openPaymentModal('FF 2', 350000)">Beli Akun</div>
+  </div>
+  <div class="account-card">
+    <h3>Akun FF 3</h3>
+    <ul>
+      <li>Level: 60</li>
+      <li>Karakter: Hayato, Laura, Rafael</li>
+      <li>Skin Senjata: Scar Titan, AWM Night</li>
+      <li>Diamond: 700+</li>
+    </ul>
+    <div class="price">Harga: Rp300.000</div>
+    <div class="buy-btn" onclick="openPaymentModal('FF 3', 300000)">Beli Akun</div>
+  </div>
+  <div class="account-card">
+    <h3>Akun FF 4</h3>
+    <ul>
+      <li>Level: 55</li>
+      <li>Karakter: K, Wukong, Nikita</li>
+      <li>Skin Senjata: M4A1 Cyber, Vector Dragon</li>
+      <li>Diamond: 600+</li>
+    </ul>
+    <div class="price">Harga: Rp250.000</div>
+    <div class="buy-btn" onclick="openPaymentModal('FF 4', 250000)">Beli Akun</div>
+  </div>
+  <div class="account-card">
+    <h3>Akun FF 5</h3>
+    <ul>
+      <li>Level: 50</li>
+      <li>Karakter: K, Alok, Chrono</li>
+      <li>Skin Senjata: MP5 Black, Scar Titan</li>
+      <li>Diamond: 500+</li>
+    </ul>
+    <div class="price">Harga: Rp200.000</div>
+    <div class="buy-btn" onclick="openPaymentModal('FF 5', 200000)">Beli Akun</div>
+  </div>
+</div>
+
+<!-- CLASH OF CLANS -->
+<h2 class="section-title">Akun Clash of Clans</h2>
+<div class="account-list">
+  <div class="account-card">
+    <h3>Akun COC 1</h3>
+    <ul>
+      <li>Town Hall: 13</li>
+      <li>Level: 180</li>
+      <li>Heroes: BK50, AQ50</li>
+      <li>Troops: Max TH13</li>
+    </ul>
+    <div class="price">Harga: Rp500.000</div>
+    <div class="buy-btn" onclick="openPaymentModal('COC 1', 500000)">Beli Akun</div>
+  </div>
+  <div class="account-card">
+    <h3>Akun COC 2</h3>
+    <ul>
+      <li>Town Hall: 12</li>
+      <li>Level: 160</li>
+      <li>Heroes: BK45, AQ45</li>
+      <li>Troops: Max TH12</li>
+    </ul>
+    <div class="price">Harga: Rp400.000</div>
+    <div class="buy-btn" onclick="openPaymentModal('COC 2', 400000)">Beli Akun</div>
+  </div>
+  <div class="account-card">
+    <h3>Akun COC 3</h3>
+    <ul>
+      <li>Town Hall: 11</li>
+      <li>Level: 140</li>
+      <li>Heroes: BK40, AQ40</li>
+      <li>Troops: Max TH11</li>
+    </ul>
+    <div class="price">Harga: Rp300.000</div>
+    <div class="buy-btn" onclick="openPaymentModal('COC 3', 300000)">Beli Akun</div>
+  </div>
+  <div class="account-card">
+    <h3>Akun COC 4</h3>
+    <ul>
+      <li>Town Hall: 10</li>
+      <li>Level: 120</li>
+      <li>Heroes: BK35, AQ35</li>
+      <li>Troops: Max TH10</li>
+    </ul>
+    <div class="price">Harga: Rp200.000</div>
+    <div class="buy-btn" onclick="openPaymentModal('COC 4', 200000)">Beli Akun</div>
+  </div>
+</div>
+
+<!-- PUBG -->
+<h2 class="section-title">Akun PUBG</h2>
+<div class="account-list">
+  <div class="account-card">
+    <h3>Akun PUBG 1</h3>
+    <ul>
+      <li>Rank: Conqueror</li>
+      <li>Level: 80</li>
+      <li>Skin Senjata: AKM Gold, M416 Blaze</li>
+    </ul>
+    <div class="price">Harga: Rp500.000</div>
+    <div class="buy-btn" onclick="openPaymentModal('PUBG 1', 500000)">Beli Akun</div>
+  </div>
+  <div class="account-card">
+    <h3>Akun PUBG 2</h3>
+    <ul>
+      <li>Rank: Diamond</li>
+      <li>Level: 70</li>
+      <li>Skin Senjata: SCAR-L Dragon, UMP45 Flame</li>
+    </ul>
+    <div class="price">Harga: Rp400.000</div>
+    <div class="buy-btn" onclick="openPaymentModal('PUBG 2', 400000)">Beli Akun</div>
+  </div>
+</div>
+
+</main>
+
+<!-- Modal Pembayaran -->
+<div id="paymentModal" class="modal">
+  <div class="modal-content">
+    <h3>Pilih Metode Pembayaran</h3>
+    <select id="paymentMethod">
+      <option value="">-- Pilih Metode --</option>
+      <option value="Dana">Dana</option>
+      <option value="GoPay">GoPay</option>
+      <option value="GoFood">GoFood</option>
+      <option value="ShopeePay">ShopeePay</option>
+      <option value="Debit">Debit</option>
+    </select>
+    <button onclick="chooseAdmin()">Lanjut</button>
+    <button onclick="closeModal()">Batal</button>
+  </div>
+</div>
+
+<!-- Modal Chat Admin -->
+<div id="adminModal" class="modal">
+  <div class="modal-content">
+    <h3>Pilih Admin untuk Chat</h3>
+    <p>Hubungi admin untuk konfirmasi pembayaran:</p>
+    <button onclick="contactAdmin('TikTok @kamusiapayat')">TikTok @kamusiapayat</button>
+    <button onclick="contactAdmin('Instagram shin_wlofrn')">Instagram shin_wlofrn</button>
+    <button onclick="closeModal()">Batal</button>
+  </div>
+</div>
+
+<script>
+let selectedAccount = '';
+let selectedPrice = 0;
+
+function openPaymentModal(account, price){
+    selectedAccount = account;
+    selectedPrice = price;
+    document.getElementById('paymentModal').style.display = 'block';
+}
+
+function closeModal(){
+    document.getElementById('paymentModal').style.display = 'none';
+    document.getElementById('adminModal').style.display = 'none';
+}
+
+function chooseAdmin(){
+    const method = document.getElementById('paymentMethod').value;
+    if(!method){
+        alert('Pilih metode pembayaran dulu!');
+        return;
+    }
+    document.getElementById('paymentModal').style.display = 'none';
+    document.getElementById('adminModal').style.display = 'block';
+}
+
+function contactAdmin(admin){
+    alert(`Silakan chat ${admin} untuk konfirmasi pembelian akun ${selectedAccount} seharga Rp${selectedPrice.toLocaleString()}`);
+    closeModal();
+}
+
+// Klik di luar modal untuk menutup
+window.onclick = function(event){
+    if(event.target.classList.contains('modal')){
+        closeModal();
+    }
+}
+</script>
+
+</body>
+</html>
